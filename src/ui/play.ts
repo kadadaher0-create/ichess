@@ -465,7 +465,7 @@ export function createPlayPage(): { el: HTMLElement; onShow: () => void } {
         h('div', {
           class: b.delta > 0 ? 'delta-up' : 'delta-down',
           style: { fontSize: '18px' },
-          text: `${b.delta > 0 ? '+' : ''}${b.delta} ELo`,
+          text: `${b.delta > 0 ? '+' : ''}${b.delta} Elo`,
         }),
       );
     }
