@@ -1,0 +1,27 @@
+{
+  "name": "ichess",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "iChess - echecs en ligne / hors ligne, IA, revision, Elo et mode 4 joueurs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "start": "node server/serve.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "server": "node server/index.mjs",
+    "server:bun": "bun server/index.mjs",
+    "perft": "bun scripts/perft.ts",
+    "check:lessons": "bun scripts/lessons-check.ts"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}

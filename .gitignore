@@ -1,0 +1,7 @@
+node_modules/
+dist/
+tools/cloudflared.exe
+*.log
+.env
+.env.*
+qr-ichess.png

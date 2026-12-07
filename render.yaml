@@ -1,0 +1,16 @@
+# iChess - service web Render (plan gratuit).
+# Le serveur unique (server/serve.mjs) sert le front compile et le relais
+# WebSocket sur le meme domaine : aucune deuxieme URL n'est necessaire.
+# Render fournit lui-meme la variable PORT : le serveur l'utilise telle quelle.
+services:
+  - type: web
+    name: ichess
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "20.18.0"
